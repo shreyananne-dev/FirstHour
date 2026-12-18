@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FirstHour | Cyber fraud first-response assistant</title>
+  <meta name="description" content="A private, step-by-step assistant for the first hour after an online fraud in India: what to do, who to call, and how to report.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Main menu">
+      <a class="brand" href="#/dashboard">
+        <span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="12 7 12 12 15 14"/></svg></span>
+        <span>FirstHour<small>Cyber fraud first response</small></span>
+      </a>
+      <nav id="nav"></nav>
+      <div class="side-foot">
+        <a class="sos" href="tel:1930"><strong>Call 1930</strong><span>National cyber fraud helpline</span></a>
+        <p class="private">&#128274; Private by design. Your case stays on this device.</p>
+      </div>
+    </aside>
+    <div class="scrim" id="scrim"></div>
+    <div class="main">
+      <header class="topbar">
+        <button class="icon-btn" id="menuBtn" aria-label="Open menu">&#9776;</button>
+        <h1 id="pageTitle">Dashboard</h1>
+        <a class="btn sos-btn" href="tel:1930">Call 1930</a>
+      </header>
+      <main id="view" tabindex="-1"></main>
+      <footer class="foot">
+        General information only, not legal advice. Always confirm with your bank and the official portals. Not affiliated with any government body.
+      </footer>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
